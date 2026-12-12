@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sandria Shijo | CSE • AI & ML</title>
+<meta name="description" content="Portfolio of Sandria Shijo, B.Tech CSE (AI & ML) student at Karunya Institute of Technology and Sciences. Projects in IoT, embedded systems, Python and web development.">
+<meta name="theme-color" content="#0B1F3A">
+<meta property="og:title" content="Sandria Shijo | CSE • AI & ML">
+<meta property="og:description" content="B.Tech CSE (AI & ML) student building with Python, C, Arduino and AI.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B1F3A'/%3E%3Ctext x='32' y='42' font-family='monospace' font-size='30' font-weight='700' text-anchor='middle' fill='%237FF0FF'%3ESS%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/style.css">
+<script>try{document.documentElement.dataset.theme=localStorage.getItem('sj-theme')||'dark'}catch(e){document.documentElement.dataset.theme='dark'}</script>
+</head>
+<body>
+<div id="bgfx" aria-hidden="true"><canvas id="bgc"></canvas></div>
+<div id="scanl" aria-hidden="true"></div>
+<div id="beam" aria-hidden="true"></div>
+
+<header class="nav">
+  <div class="nav-in">
+    <a class="logo" href="#home" aria-label="Back to top">SS.</a>
+    <nav class="menu" id="menu" aria-label="Sections">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#credentials">Credentials</a>
+      <a href="#journey">Journey</a>
+      <a href="#contact">Contact</a>
+      <a class="resume-link" href="resume.html">Resume ↗</a>
+    </nav>
+    <div class="tools">
+      <button class="icon-btn" id="sjToggle" type="button" aria-pressed="true" aria-label="Show or hide Sanjo"><span class="sj-label">Sanjo</span><span class="sj-state">on</span></button>
+      <button class="icon-btn" id="themeBtn" type="button" aria-label="Switch theme"></button>
+      <button class="icon-btn burger" id="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    </div>
+  </div>
+  <div id="prog" aria-hidden="true"></div>
+</header>
+
+<div class="page">
+<main>
+  <section class="hero" id="home" data-react="hero">
+    <div class="halo" aria-hidden="true"></div>
+    <div class="term" aria-hidden="true"><div class="tt">sanjo@portfolio:~</div><pre id="term"></pre></div>
+    <div class="hero-in">
+      <div id="eyebrow"><span id="eb"></span></div>
+      <h1 id="name"></h1>
+      <div id="rule"></div>
+      <div id="roleline"><span class="pr">&gt;</span> <span id="role"></span><span class="cr">_</span></div>
+      <p class="intro" id="intro"></p>
+      <div class="chips" id="heroChips"></div>
+      <div class="ctas">
+        <a class="btn" href="#journey">Explore my journey ↓</a>
+        <a class="btn" id="heroGit" href="https://github.com/sandriashijo" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        <a class="btn" href="resume.html">Resume ↗</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="about" data-react="about" data-cmd="cat about.md">
+    <div class="wrap">
+      <div class="sh"><span class="idx">01 // about</span><h2>About me</h2></div>
+      <div class="about-grid">
+        <div id="aboutText" class="reveal"></div>
+        <div class="card facts reveal" id="facts" style="--rd:120ms"></div>
+      </div>
+      <h3 class="sub">// currently focusing on</h3>
+      <div class="focus-grid" id="focus"></div>
+      <div class="aim reveal" id="aim"></div>
+    </div>
+  </section>
+
+  <section class="sec" id="skills" data-react="skills" data-cmd="ls toolkit/">
+    <div class="wrap">
+      <div class="sh"><span class="idx">02 // toolkit</span><h2>Skills and tools</h2></div>
+      <div class="skill-grid" id="skills-grid"></div>
+    </div>
+  </section>
+
+  <section class="sec" id="projects" data-react="projects" data-cmd="ls projects/">
+    <div class="wrap">
+      <div class="sh"><span class="idx">03 // projects</span><h2>Things I've built</h2></div>
+      <div class="proj-grid" id="proj-grid"></div>
+    </div>
+  </section>
+
+  <section class="sec" id="experience" data-react="experience" data-cmd="git log --experience">
+    <div class="wrap">
+      <div class="sh"><span class="idx">04 // experience</span><h2>Experience and activities</h2></div>
+      <div class="exp-list" id="exp-list"></div>
+    </div>
+  </section>
+
+  <section class="sec" id="credentials" data-react="credentials" data-cmd="ls certs/">
+    <div class="wrap">
+      <div class="sh"><span class="idx">05 // credentials</span><h2>Certifications and courses</h2></div>
+      <div class="cred-grid" id="cred-grid"></div>
+    </div>
+  </section>
+
+  <section class="sec" id="journey" data-react="journey" data-cmd="tail journey.log">
+    <div class="wrap">
+      <div class="sh"><span class="idx">06 // journey</span><h2>My learning journey</h2></div>
+      <div class="tl"><div class="tl-fill"></div><div id="tl-items"></div></div>
+    </div>
+  </section>
+
+  <section class="sec" id="contact" data-react="contact" data-cmd="./connect.sh">
+    <div class="wrap">
+      <div class="sh"><span class="idx">07 // contact</span><h2>Let's connect</h2></div>
+      <p class="lead" id="contactText"></p>
+      <div class="contact-grid">
+        <div class="card" style="--rd:0ms"><div class="links-list" id="links-list"></div></div>
+        <div class="card win">
+          <div class="win-bar" aria-hidden="true"><i></i><i></i><i></i><span>sanjo@portfolio:~/send-message</span></div>
+          <form id="cform" novalidate>
+            <div class="field"><label for="f-name">&gt; name</label><input id="f-name" type="text" autocomplete="name" placeholder="Your name" maxlength="80"><span class="err" aria-live="polite"></span></div>
+            <div class="field"><label for="f-email">&gt; email</label><input id="f-email" type="email" autocomplete="email" placeholder="name@example.com" maxlength="120"><span class="err" aria-live="polite"></span></div>
+            <div class="field"><label for="f-message">&gt; message</label><textarea id="f-message" placeholder="Write your message here" maxlength="2000"></textarea><span class="err" aria-live="polite"></span></div>
+            <input class="hp" type="text" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <div class="form-foot">
+              <button class="btn solid" id="sendBtn" type="submit"><span>Send message</span></button>
+              <div class="status" id="status" role="status" aria-live="polite"></div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap"><span id="footerText"></span></div></footer>
+</div>
+
+<div id="sanjo" aria-label="Sanjo the mascot"></div>
+<div id="plane" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M10 14l11-11"/><path d="M21 3l-6.5 18a.55.55 0 0 1-1 0l-3.5-7-7-3.5a.55.55 0 0 1 0-1L21 3"/></svg></div>
+
+<script src="js/data.js"></script>
+<script src="js/sanjo.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
